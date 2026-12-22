@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.0")
+            .exact("15.20.1")
         ),
         .package(
             url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPAdMobAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-AdMob/releases/download/15.20.0/TPAdMobAdapter-15.20.0.xcframework.zip",
-            checksum: "5e4d6ab8bdc65d8e391cdd51758a9cf059a920b8410d64633dfb282d527374b2"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-AdMob/releases/download/15.20.1/TPAdMobAdapter-15.20.1.xcframework.zip",
+            checksum: "9a4a9b825339c3570d8cc4bc9a233edd89e45896691fbceed22240da333028ef"
         ),
     ]
 )
